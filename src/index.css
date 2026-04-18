@@ -1,0 +1,10 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #1a1a2e; color: #eee; }
+h1, h2 { color: #e94560; }
+input, select, textarea { background: #16213e; color: #eee; border: 1px solid #e94560; border-radius: 6px; padding: 8px 12px; width: 100%; margin-bottom: 10px; }
+button { background: #e94560; color: white; border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; font-size: 14px; }
+button:hover { background: #c73652; }
+button.secondary { background: #0f3460; }
+button.secondary:hover { background: #1a4a80; }
+button.danger { background: #8b0000; }
+button.danger:hover { background: #a00000; }
